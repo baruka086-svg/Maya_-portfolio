@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Maya Banjara - Data Scientist</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "primary": "#bec6e0",
+                      "surface-container-highest": "#323537",
+                      "on-secondary-fixed-variant": "#005047",
+                      "on-tertiary-fixed": "#000767",
+                      "on-secondary-container": "#004d44",
+                      "tertiary-fixed": "#e0e0ff",
+                      "surface-container": "#1d2022",
+                      "surface-tint": "#bec6e0",
+                      "surface-container-high": "#272a2c",
+                      "tertiary-fixed-dim": "#bdc2ff",
+                      "on-primary": "#283044",
+                      "surface-container-lowest": "#0b0f10",
+                      "on-primary-fixed-variant": "#3f465c",
+                      "error-container": "#93000a",
+                      "secondary-fixed": "#62fae3",
+                      "on-secondary-fixed": "#00201c",
+                      "on-surface": "#e0e3e5",
+                      "primary-fixed": "#dae2fd",
+                      "on-secondary": "#003731",
+                      "on-tertiary": "#131e8c",
+                      "inverse-on-surface": "#2d3133",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#bec6e0",
+                      "outline": "#909097",
+                      "surface-bright": "#363a3b",
+                      "on-surface-variant": "#c6c6cd",
+                      "on-tertiary-fixed-variant": "#2f3aa3",
+                      "outline-variant": "#45464d",
+                      "surface": "#101415",
+                      "secondary-container": "#03c6b2",
+                      "on-tertiary-container": "#6c77e1",
+                      "on-primary-fixed": "#131b2e",
+                      "surface-container-low": "#191c1e",
+                      "surface-variant": "#323537",
+                      "background": "#101415",
+                      "tertiary-container": "#00055c",
+                      "surface-dim": "#101415",
+                      "on-error": "#690005",
+                      "on-background": "#e0e3e5",
+                      "inverse-surface": "#e0e3e5",
+                      "on-primary-container": "#798098",
+                      "secondary": "#44e2cd",
+                      "inverse-primary": "#565e74",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#3cddc7",
+                      "tertiary": "#bdc2ff",
+                      "primary-container": "#0f172a"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "base": "8px",
+                      "stack-sm": "12px",
+                      "margin-desktop": "64px",
+                      "margin-mobile": "16px",
+                      "stack-lg": "48px",
+                      "container-max": "1280px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "headline-xl": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Inter"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-xl-mobile": [
+                              "Inter"
+                      ],
+                      "caption": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-xl": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-xl-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #101415; /* Fallback */
+            color: #e0e3e5;
+        }
+        .data-grid-bg {
+            background-image: 
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            mask-image: radial-gradient(circle at center, black 40%, transparent 80%);
+            -webkit-mask-image: radial-gradient(circle at center, black 40%, transparent 80%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full bg-background/80 backdrop-blur-md z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto h-20">
+<div class="font-headline-md text-headline-md font-bold text-on-background">Maya Banjara</div>
+<nav class="hidden md:flex gap-stack-md">
+<a class="text-secondary border-b-2 border-secondary pb-1 font-body-md text-body-md cursor-pointer active:scale-95" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md hover:text-secondary transition-all duration-200 cursor-pointer active:scale-95" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md hover:text-secondary transition-all duration-200 cursor-pointer active:scale-95" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md hover:text-secondary transition-all duration-200 cursor-pointer active:scale-95" href="#projects">Projects</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-md text-body-md hover:text-secondary transition-all duration-200 cursor-pointer active:scale-95" href="#contact">Contact</a>
+</nav>
+<button class="hidden md:block px-4 py-2 border border-outline rounded text-primary hover:text-secondary hover:border-secondary transition-colors font-label-mono text-label-mono cursor-pointer active:scale-95">Resume</button>
+<button class="md:hidden text-on-surface-variant p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 px-margin-mobile md:px-margin-desktop overflow-hidden" id="home">
+<div class="absolute inset-0 w-full h-full data-grid-bg pointer-events-none"></div>
+<div class="relative z-10 max-w-container-max mx-auto text-center w-full flex flex-col items-center gap-stack-lg">
+<div class="space-y-stack-sm max-w-3xl">
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-background">Maya Banjara</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Data Scientist | Turning Complex Data into Actionable Insights</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-stack-sm items-center">
+<a class="px-6 py-3 bg-secondary text-on-secondary rounded font-label-mono text-label-mono hover:opacity-90 transition-opacity" href="#projects">View My Work</a>
+<a class="px-6 py-3 border border-outline rounded text-primary hover:text-secondary hover:border-secondary transition-colors font-label-mono text-label-mono" href="#contact">Contact Me</a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="about">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 relative">
+<div class="bg-cover bg-center w-full aspect-square rounded-lg shadow-lg border border-outline-variant/30" data-alt="A professional, high-contrast black and white portrait of a data scientist in a modern analytical workspace. Subtle teal and blue data visualization overlays softly glow in the background. The lighting is precise, dramatic, and emphasizes technical competence. Minimalist setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMUZUkOVQvP8lLdXw4FIZfFgBUq1Oig4eCoNYleV0hgBuNOBC2HGsE9mAVyb4od8TzXw3j_rfM7LGb35_gcczwX8jAIaxqgpdqFknz6QzT3Atjg3rcro2pm6w2DshTPkSctCOwlpQaw1gYfZpN6PK-MkMJUY9lDVe0KdejZmZvD7fv2jDBkwPUGJfAYkkwXeyezfWY3TMHQCz5MXdD7yKp0H7CvzU_MhpeHBhHiaD1tVUnPoJ7--Rk')"></div>
+<div class="absolute -bottom-4 -right-4 w-3/4 h-3/4 border-b-2 border-r-2 border-secondary rounded-br-lg -z-10 opacity-50"></div>
+</div>
+<div class="md:col-span-7 flex flex-col gap-stack-md md:pl-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg text-on-background">About Me</h2>
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        I am a Data Scientist dedicated to translating opaque datasets into clear, actionable narratives. My approach bridges the gap between rigorous statistical analysis and strategic business application. I thrive on uncovering hidden patterns and building models that drive measurable impact.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        With a foundation in advanced mathematics and applied machine learning, I specialize in developing predictive architectures and sophisticated data visualizations. My passion lies in data storytelling—ensuring that complex findings are accessible and compelling to stakeholders at all technical levels.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-dim" id="skills">
+<div class="max-w-container-max mx-auto flex flex-col gap-stack-lg">
+<div class="text-center flex flex-col items-center gap-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Skills &amp; Expertise</h2>
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-gutter">
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">code</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Python</h3>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[90%]"></div>
+</div>
+</div>
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">database</span>
+<h3 class="font-headline-md text-headline-md text-on-background">SQL</h3>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[85%]"></div>
+</div>
+</div>
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">model_training</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Machine Learning</h3>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[80%]"></div>
+</div>
+</div>
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">bar_chart</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Data Visualization</h3>
+<p class="font-caption text-caption text-on-surface-variant">Tableau, PowerBI</p>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[95%]"></div>
+</div>
+</div>
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">function</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Statistics</h3>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[75%]"></div>
+</div>
+</div>
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded border border-outline-variant/50 flex flex-col gap-stack-sm hover:border-secondary/50 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl">cloud</span>
+<h3 class="font-headline-md text-headline-md text-on-background">Cloud Computing</h3>
+<div class="w-full h-1 bg-surface-container-highest rounded overflow-hidden">
+<div class="h-full bg-secondary w-[70%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-container-lowest" id="projects">
+<div class="max-w-container-max mx-auto flex flex-col gap-stack-lg">
+<div class="text-center flex flex-col items-center gap-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Projects Preview</h2>
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Project Card -->
+<article class="bg-surface-container rounded overflow-hidden border-t-2 border-secondary flex flex-col">
+<div class="bg-cover bg-center w-full h-48" data-alt="A dark, abstract digital visualization representing customer segmentation. Floating clusters of glowing dots in teal and blue hues connected by thin, sharp lines against a deep midnight background. High-tech, minimalist, data-driven aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFR-Qs1KF9xUC4hrzPlmmu1FQbRXUASrw3i7yVQHLLXquXrR5twVaKMbhhZUzakUGKKEmaOX-nh7PSZwSlhHqO16Zb_LOyRfKIfeQtb-sfqbWbo8vOvQKeHveNnFGjDnojVwFFQ-SrSFfIJI0hBY1YDEVIFwjpISh77VA8ZnSMsV_0SV6YJuunxS98PUoN8obhFrx8JUOCFo3R4-Oh04IDuvOMYjqzZu0fqort7pGqowWhdymee9Bh')"></div>
+<div class="p-6 flex flex-col gap-stack-sm grow">
+<h3 class="font-headline-md text-headline-md text-on-background">Customer Segmentation Analysis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant grow">Applied K-Means clustering to a large retail dataset to identify distinct customer cohorts, enabling targeted marketing strategies and improving ROI by 15%.</p>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 bg-surface-container-highest text-primary rounded font-label-mono text-label-mono">Python</span>
+<span class="px-2 py-1 bg-surface-container-highest text-primary rounded font-label-mono text-label-mono">Scikit-Learn</span>
+</div>
+</div>
+</article>
+<!-- Project Card -->
+<article class="bg-surface-container rounded overflow-hidden border-t-2 border-tertiary flex flex-col">
+<div class="bg-cover bg-center w-full h-48" data-alt="A sleek, dark dashboard visualization showing predictive maintenance metrics. Line graphs indicating machine health trending downwards before a sharp intervention point. Glowing purple and blue lines on a dark grey technical grid. Professional and analytical mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALNDGh0S_aDIOKJ0HluePlcIZlX6qUdbfhiN3kHmMxnlU6kx6kaXGpDITf0HORgm17m-pZDRtHc87J3-c4xVN0gEoRlySS764-qHLTIxwnic4bjI0Y6iFAcnyWgPHOUBGRNPX-i3NBRNR1LA9ZtuSPSwFCWv765X2gSkY1zz6iaN70eaBnt8ok3qzegYz_O75zK7e6FydHHN0IrEIzrsuyvDfRDZ3UPB0sHNimySf0vWglApr7k96w')"></div>
+<div class="p-6 flex flex-col gap-stack-sm grow">
+<h3 class="font-headline-md text-headline-md text-on-background">Predictive Maintenance Model</h3>
+<p class="font-body-md text-body-md text-on-surface-variant grow">Developed a time-series forecasting model using sensor data to predict equipment failure, reducing unexpected downtime by 30% in manufacturing environments.</p>
+<div class="flex flex-wrap gap-2 mt-4">
+<span class="px-2 py-1 bg-surface-container-highest text-primary rounded font-label-mono text-label-mono">SQL</span>
+<span class="px-2 py-1 bg-surface-container-highest text-primary rounded font-label-mono text-label-mono">TensorFlow</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop bg-surface-dim" id="contact">
+<div class="max-w-container-max mx-auto max-w-2xl flex flex-col gap-stack-lg">
+<div class="text-center flex flex-col items-center gap-stack-sm">
+<h2 class="font-headline-lg text-headline-lg text-on-background">Contact</h2>
+<div class="w-12 h-1 bg-secondary rounded-full"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">mayanayak6268@gmail.com</p>
+</div>
+<form class="flex flex-col gap-stack-sm bg-surface-container p-8 rounded border border-outline-variant/30">
+<div class="flex flex-col gap-1">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="name">Name</label>
+<input class="bg-surface-container-lowest border border-outline-variant rounded p-3 text-on-background focus:border-secondary focus:ring-0 font-body-md" id="name" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="email">Email</label>
+<input class="bg-surface-container-lowest border border-outline-variant rounded p-3 text-on-background focus:border-secondary focus:ring-0 font-body-md" id="email" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-mono text-label-mono text-on-surface-variant" for="message">Message</label>
+<textarea class="bg-surface-container-lowest border border-outline-variant rounded p-3 text-on-background focus:border-secondary focus:ring-0 font-body-md" id="message" required="" rows="4"></textarea>
+</div>
+<button class="mt-4 px-6 py-3 bg-secondary text-on-secondary rounded font-label-mono text-label-mono hover:opacity-90 transition-opacity self-end" type="submit">Send Message</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-stack-md max-w-container-max mx-auto">
+<p class="font-caption text-caption text-primary">© 2024 Maya Banjara. Built for data storytelling.</p>
+<div class="flex gap-stack-sm mt-4 md:mt-0">
+<a class="font-label-mono text-label-mono text-secondary text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">LinkedIn</a>
+<a class="font-label-mono text-label-mono text-secondary text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">GitHub</a>
+<a class="font-label-mono text-label-mono text-secondary text-on-surface-variant hover:text-secondary transition-colors transition-opacity hover:opacity-80" href="#">Twitter</a>
+</div>
+</div>
+</footer>
+</body></html>
